@@ -1,7 +1,7 @@
 ---
 title: gTheme
 tagline: A theme switcher and community theme library for the Ghostty terminal
-order: 4
+order: 5
 role: Personal project
 dates: Apr – May 2026
 stack: [Bash, GitHub Actions, Python, HTML, CSS, JavaScript]

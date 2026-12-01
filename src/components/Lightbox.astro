@@ -173,6 +173,7 @@
       if (item instanceof HTMLImageElement) {
         view = new Image();
         view.src = item.currentSrc || item.src;
+        view.poster = item.poster;
         view.alt = item.alt;
       } else {
         item.pause();

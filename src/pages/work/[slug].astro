@@ -49,7 +49,7 @@ const otherStudies = (await getCollection('case-studies'))
     {
       heroVideo && (
         <div class="vwrap">
-          <video src={heroVideo} controls muted playsinline preload="metadata" aria-label={heroLabel ?? `${title} walkthrough`} />
+          <video src={heroVideo} poster={heroVideo.replace(/\.mp4$/, '-poster.jpg')} controls muted playsinline preload="metadata" aria-label={heroLabel ?? `${title} walkthrough`} />
         </div>
       )
     }

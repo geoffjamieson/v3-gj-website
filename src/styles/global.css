@@ -11,7 +11,7 @@
      phones have neither and use their own system font */
   --font-body: 'Lucida Grande', 'Lucida Sans Unicode', Geneva, ui-sans-serif, system-ui, sans-serif;
   --font-head: var(--font-body);
-  --body-size: 15px;
+  --body-size: 16px;
   --head-weight: 700;
   /* Section headings: Work, About, Let's talk, and the h2s on case studies and About */
   --section-head-size: 1.7rem;
@@ -50,6 +50,7 @@
     color: var(--text);
     font-family: var(--font-body, ui-sans-serif, system-ui, sans-serif);
     font-size: var(--body-size, 1rem);
+    line-height: 1.7;
   }
   a {
     @apply underline underline-offset-2;
@@ -138,6 +139,11 @@
   }
   .work-list {
     @apply grid gap-8;
+  }
+  /* A faint line between projects, none above the first or below the last */
+  .work-list li + li {
+    border-top: 1px solid color-mix(in srgb, var(--border) 60%, transparent);
+    padding-top: 2rem;
   }
   /* Each project: a small screenshot beside its title, tagline and stack */
   .work-list a {

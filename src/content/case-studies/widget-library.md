@@ -1,12 +1,12 @@
 ---
 title: Widget library
 tagline: Building a shared widget library for a medical education company
-order: 2
+order: 3
 role: Frontend Developer, LCube Studios
 dates: Feb – Jun 2026
 stack: [Vue 3, TypeScript, Vite, Pinia, Tailwind, Web Components]
 homeStack: [Vue, TypeScript, Web Components]
-cover: ../../assets/case-studies/widget-library/wl-irae-search-typed.png
+cover: ../../assets/case-studies/widget-library/wl-cover.png
 heroVideo: /videos/widget-library/wl-playground-walkthrough.mp4
 heroLabel: A walkthrough of the widget playground
 ---

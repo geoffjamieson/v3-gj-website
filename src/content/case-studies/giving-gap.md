@@ -9,7 +9,7 @@ homeStack: [Nuxt, TypeScript, Sanity, Auth0]
 links:
   - label: givinggap.org
     url: https://givinggap.org
-cover: ../../assets/case-studies/giving-gap/gg-events-highlight.png
+cover: ../../assets/case-studies/giving-gap/gg-cover.png
 heroVideo: /videos/giving-gap/gg-homepage-scroll.mp4
 heroLabel: Scrolling through the Giving Gap homepage
 ---
@@ -46,7 +46,7 @@ Most of the difficulty was scale. The old code was hard to read, so much of the 
 
 </div>
 
-<div class="vwrap"><video src="/videos/giving-gap/gg-submit-form.mp4" aria-label="Filling out the Giving Gap organization submission form" controls muted playsinline preload="metadata"></video></div>
+<div class="vwrap"><video src="/videos/giving-gap/gg-submit-form.mp4" poster="/videos/giving-gap/gg-submit-form-poster.jpg" aria-label="Filling out the Giving Gap organization submission form" controls muted playsinline preload="metadata"></video></div>
 
 </div>
 
@@ -56,7 +56,7 @@ Most of the difficulty was scale. The old code was hard to read, so much of the 
 
 <div class="shots">
 
-<div class="vwrap"><video src="/videos/giving-gap/gg-dashboard-record-walkthrough.mp4" aria-label="A walkthrough of an organization record in the Giving Gap dashboard, with details blurred" controls muted playsinline preload="metadata"></video></div>
+<div class="vwrap"><video src="/videos/giving-gap/gg-dashboard-record-walkthrough.mp4" poster="/videos/giving-gap/gg-dashboard-record-walkthrough-poster.jpg" aria-label="A walkthrough of an organization record in the Giving Gap dashboard, with details blurred" controls muted playsinline preload="metadata"></video></div>
 
 </div>
 
@@ -64,7 +64,7 @@ Most of the difficulty was scale. The old code was hard to read, so much of the 
 
 <div class="shots">
 
-<div class="vwrap tall"><video src="/videos/giving-gap/gg-imani-chat-mobile.mp4" aria-label="Chatting with the Imani assistant on a phone" controls muted playsinline preload="metadata"></video></div>
+<div class="vwrap tall"><video src="/videos/giving-gap/gg-imani-chat-mobile.mp4" poster="/videos/giving-gap/gg-imani-chat-mobile-poster.jpg" aria-label="Chatting with the Imani assistant on a phone" controls muted playsinline preload="metadata"></video></div>
 
 </div>
 

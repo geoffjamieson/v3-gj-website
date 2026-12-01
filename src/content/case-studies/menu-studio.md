@@ -1,7 +1,7 @@
 ---
 title: Menu Studio
 tagline: An AI marketing app for food and beverage businesses
-order: 3
+order: 4
 role: Frontend Developer, LCube Studios
 dates: Aug – Sep 2026
 stack: [Next.js, TypeScript, Supabase, Claude API, Gemini API, Vercel]
@@ -11,7 +11,7 @@ heroVideo: /videos/menu-studio/ama-generate-walkthrough.mp4
 heroLabel: Generating a campaign in Menu Studio
 ---
 
-Menu Studio is for restaurants and food businesses without a marketing team. You upload a photo of a dish and get back four campaign images, plus a caption and hashtags. I took it from a prototype that didn't work end to end to a working app in production, built with AI coding tools, with me making the technical decisions, reviewing the code and testing it.
+Menu Studio is for restaurants and food businesses without a marketing team. You upload a photo of a dish and get back four campaign images, plus a caption and hashtags. I took it from a prototype that didn't work end to end to a working app in production, built with Claude Code, with me making the architecture decisions, reviewing the code and testing it.
 
 ## The problem
 
@@ -19,7 +19,7 @@ The idea was to give food businesses campaign-ready images without a photo shoot
 
 ## My role
 
-I first worked on the prototype, cleaning up a lot of its code and fixing bugs and security issues, then started over, keeping only the concept. I used AI coding tools to write the code. I decided how each part should work, had it built to that plan, reviewed it and tested everything myself. It took many rounds, and when things broke I debugged them, both the traditional way and with AI, which is much faster when you understand what you're looking at. I also worked through deployment, environment setup and the database's permission edge cases, and documented them.
+I first cleaned up the prototype, fixing a lot of bugs and security issues, then started over, keeping only the concept. I built it with Claude Code, guide coding rather than vibe coding. I made almost every architecture and system decision, had it built to that plan, and reviewed and tested everything myself. I also worked through deployment, environment setup and the database's permission edge cases, and documented them.
 
 ## How I built it
 

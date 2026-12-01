@@ -1,11 +1,11 @@
 ---
 title: Music Visualizer
 tagline: A music player with a visualizer, on an HTTP server I wrote from scratch
-order: 5
+order: 2
 role: Personal project
 dates: Oct – Nov 2026
 stack: [TypeScript, Node.js, JavaScript, Web Audio API, Canvas, Electron]
-homeStack: [TypeScript, Node.js, Web Audio]
+homeStack: [TypeScript, Node.js, Web Audio, Electron]
 links:
   - label: GitHub
     url: https://github.com/geoffjamieson/music-visualizer
@@ -24,7 +24,7 @@ I wanted to understand what frameworks like Express actually do under the hood. 
 
 I wrote the server and the music library myself, along with the first version of the player page and its spectrum. For that part I used Claude as a teacher, asking for hints and code reviews while I wrote the code.
 
-The last stretch went differently. I planned the layout and the features, and Claude mocked up the look. When I lost steam on the audio and design work, I had Claude Code build the interface, the EQ and the Mac app from those decisions, so the project would get finished. The README on GitHub says exactly which parts are which.
+For the last stretch, I took it to the finish line with Claude Code. I planned the layout from early-2000s player skins, chose and steered the look from Claude's mockups, and made the structure and scope calls. Claude Code then built the interface, the EQ and the Electron Mac app from that direction. The README on GitHub says which parts are which.
 
 ## How I built it
 
@@ -33,7 +33,7 @@ The last stretch went differently. I planned the layout and the features, and Cl
 - **ID3 tags parsed by hand.** The server reads only the tag bytes at the start of each MP3 to get the title, artist, album and track, decoding the text as latin1, UTF-16 or UTF-8 depending on what the tag says.
 - **A spectrum on a log scale.** The first visual sends the audio through a Web Audio analyser and groups its frequency bins into third-octave bars, so bass and treble get equal room, the way ears hear them.
 
-Claude Code built the rest, not me. That covers the player's pod and its panels as draggable windows, the meters and oscilloscope, a 10-band EQ, the visualizer, `.m3u8` playlists and the Electron app.
+From my plan, Claude Code built the rest, which covers the player's pod and its panels as draggable windows, the meters and oscilloscope, a 10-band EQ, the visualizer, `.m3u8` playlists and the Electron app.
 
 <div class="shots">
 
@@ -54,4 +54,4 @@ Claude Code built the rest, not me. That covers the player's pod and its panels 
 
 ## What I learned
 
-Writing the server showed me how HTTP actually works. Seeking only works with range requests, TCP can split one request across several packets, and a path has to be decoded before it's checked for safety. I also learned what keeps me going. The server, the routes and the API had me hooked, while low-level audio data and visual design drained me. So the next project I'm planning leans into the backend and databases.
+Writing the server showed me how HTTP actually works. Seeking only works with range requests, TCP can split one request across several packets, and a path has to be decoded before it's checked for safety. I also learned what I enjoy most. The server, the routes and the API had me hooked, more than low-level audio data or visual design, so the next project I'm planning leans into the back end and databases.
