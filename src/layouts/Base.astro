@@ -47,6 +47,8 @@ const ogImage = new URL('/og.png', Astro.site);
     {/* Vercel Web Analytics: cookieless page views. Same as their Astro component, without the package */}
     <script is:inline>
       window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+      // Skip Geoff's own visits: a browser with localStorage 'va-disable' set sends nothing
+      window.va('beforeSend', (event) => (localStorage.getItem('va-disable') ? null : event));
     </script>
     <script is:inline defer src="/_vercel/insights/script.js"></script>
 
