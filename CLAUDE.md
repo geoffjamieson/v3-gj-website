@@ -1,6 +1,6 @@
 # CLAUDE.md: v3 portfolio site
 
-Geoff Jamieson's portfolio, built with Astro and Tailwind. It replaces v2 (`~/Code/v2-gj-website`) at geoffjamieson.com and deploys on Vercel from its own repo. See `AGENTS.md` for Astro's own notes (dev server in background mode, docs links).
+Geoff Jamieson's portfolio, built with Astro and Tailwind. It replaced v2 at geoffjamieson.com and deploys on Vercel from its own repo. See `AGENTS.md` for Astro's own notes (dev server in background mode, docs links).
 
 ## How we work
 
@@ -9,10 +9,10 @@ Geoff Jamieson's portfolio, built with Astro and Tailwind. It replaces v2 (`~/Co
 
 ## Where things live
 
-- `src/content/case-studies/*.md`: the four case studies (frontmatter holds the header; `order` sets the Work list order). They follow `docs/case-study-outline.md`.
+- `src/content/case-studies/*.md`: the five case studies (frontmatter holds the header; `order` sets the Work list order). They follow `docs/case-study-outline.md`.
 - `src/pages/index.astro` and `src/pages/about.astro`: home and About copy, written directly in the page.
 - `src/data/site.ts`: email and profile links.
-- Fonts: Lucida Grande throughout (body 15px, headings bold), a system font on Mac (Lucida Sans Unicode on Windows), so nothing is self-hosted. Phones don't have it and show their own system font. Set by `--font-body` and `--font-head` in `src/styles/global.css`.
+- Fonts: Lucida Grande throughout (body 16px, headings bold), a system font on Mac (Lucida Sans Unicode on Windows), so nothing is self-hosted. Phones don't have it and show their own system font. Set by `--font-body` and `--font-head` in `src/styles/global.css`.
 - `src/components/logo/`: the gj logo (Kilo's g and j, softly inflated, springs into a stacked layout on hover) and the button that lets visitors change its colour. `src/components/ThemeToggle.astro` is the light/dark toggle; colours are tokens at the top of `src/styles/global.css`. Both choices are saved in localStorage and applied before paint by the inline script in `Base.astro`.
 - `src/assets/`: images (optimised by Astro). `public/videos/<slug>/`: videos, served as is.
 - No resume on the site (Geoff's call, 2026-11-05). The case studies and About cover it, and LinkedIn has the timeline.
